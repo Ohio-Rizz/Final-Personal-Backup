@@ -48,7 +48,7 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-11-19",
-      "worked": "I storyboarded my game with Caleb. We established the direction in which we would like our game to go.",
+      "worked": "I storyboarded the game and added the slums and missions that these areas/environments should have.",
       "next": "continue establishing the story and direction.",
       "blocker": "Nothing at the moment.",
       "evidence": "https://github.com/Ohio-Rizz/Final-Personal-Backup"
@@ -115,6 +115,15 @@
         "date": "2026-11-19",
         "revision": 1,
         "worked": "I storyboarded my game with Caleb. We established the direction in which we would like our game to go.",
+        "next": "continue establishing the story and direction.",
+        "blocker": "Nothing at the moment.",
+        "evidence": "https://github.com/Ohio-Rizz/Final-Personal-Backup",
+        "tasks": []
+      },
+      {
+        "date": "2026-11-19",
+        "revision": 2,
+        "worked": "I storyboarded the game and added the slums and missions that these areas/environments should have.",
         "next": "continue establishing the story and direction.",
         "blocker": "Nothing at the moment.",
         "evidence": "https://github.com/Ohio-Rizz/Final-Personal-Backup",
