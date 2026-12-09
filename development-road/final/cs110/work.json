@@ -51,8 +51,8 @@
       "meeting": "CS110-2026-12-08",
       "worked": "I added a bunch to the team doc its the Helix City — Game Design & Narrative Document, everyone can edit it. I also added a section called: Item descriptions, which includes items that have lore within the story. I have 3 items being 2 memory chips and a teddy bear all with descriptions and locations etc. Please find an asset for the teddy bear, with patchwork and button eyes. If you can't, edit the team document and remove the specific description of the teddy.",
       "next": "I'll work on adding more tomorrow focusing on the hotel and the city itself.",
-      "blocker": "",
-      "evidence": ""
+      "blocker": "A patchwork teddy bear with button eyes",
+      "evidence": "https://docs.google.com/document/d/1G4r-zqL2Zx3RgOQX-PALf-1uC69H0FSDov0L8BMNWi0/edit?tab=t.0#heading=h.qmhxmxwc7bjg"
     },
     "requirements": [
       {
@@ -143,6 +143,15 @@
         "next": "Refine current story as its completed.",
         "blocker": "Nothing.",
         "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "I added a bunch to the team doc its the Helix City — Game Design & Narrative Document, everyone can edit it. I also added a section called: Item descriptions, which includes items that have lore within the story. I have 3 items being 2 memory chips and a teddy bear all with descriptions and locations etc. Please find an asset for the teddy bear, with patchwork and button eyes. If you can't, edit the team document and remove the specific description of the teddy.",
+        "next": "I'll work on adding more tomorrow focusing on the hotel and the city itself.",
+        "blocker": "A patchwork teddy bear with button eyes",
+        "evidence": "https://docs.google.com/document/d/1G4r-zqL2Zx3RgOQX-PALf-1uC69H0FSDov0L8BMNWi0/edit?tab=t.0#heading=h.qmhxmxwc7bjg",
         "tasks": []
       }
     ]
