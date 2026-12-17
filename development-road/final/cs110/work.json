@@ -49,8 +49,8 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-12-17",
-      "worked": "I playtested the game.",
-      "next": "",
+      "worked": "I play-tested the game.",
+      "next": "Nothing we're done.",
       "blocker": "",
       "evidence": ""
     },
@@ -152,6 +152,15 @@
         "next": "I'll work on adding more tomorrow focusing on the hotel and the city itself.",
         "blocker": "A patchwork teddy bear with button eyes",
         "evidence": "https://docs.google.com/document/d/1G4r-zqL2Zx3RgOQX-PALf-1uC69H0FSDov0L8BMNWi0/edit?tab=t.0#heading=h.qmhxmxwc7bjg",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "I play-tested the game.",
+        "next": "Nothing we're done.",
+        "blocker": "",
+        "evidence": "",
         "tasks": []
       }
     ]
