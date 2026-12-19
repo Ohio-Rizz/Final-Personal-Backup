@@ -48,9 +48,9 @@
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS110-2026-12-17",
-      "worked": "I play-tested the game. 111",
-      "next": "Nothing we're done.",
+      "meeting": "CS110-2026-12-15",
+      "worked": "I did some of the final story bits with a grand decision at the end of the game fulfilling one of the star requirements.",
+      "next": "Hope for the best.",
       "blocker": "",
       "evidence": ""
     },
@@ -186,6 +186,42 @@
         "revision": 4,
         "worked": "I play-tested the game. 111",
         "next": "Nothing we're done.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-11-17",
+        "revision": 1,
+        "worked": "We story-boarded the game",
+        "next": "Continue developing the game.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "We continued story boarding the game.",
+        "next": "Search for assets for the game.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "I searched for assets and continued the story of the game, Giving it distinct areas and levels, and adding objectives for the player.",
+        "next": "Search for more assets and storyboard.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": []
+      },
+      {
+        "date": "2026-12-15",
+        "revision": 1,
+        "worked": "I did some of the final story bits with a grand decision at the end of the game fulfilling one of the star requirements.",
+        "next": "Hope for the best.",
         "blocker": "",
         "evidence": "",
         "tasks": []
