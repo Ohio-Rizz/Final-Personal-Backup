@@ -136,6 +136,24 @@
         "test": "",
         "link": "",
         "done": true
+      },
+      "levels": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": false
+      },
+      "dialogue": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": false
+      },
+      "save": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
