@@ -124,7 +124,14 @@
       "personal": "Story",
       "questions": "None"
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
+      }
+    },
     "dailyDraft": {
       "meeting": "CS110-2026-12-15",
       "worked": "I did some of the final story bits with a grand decision at the end of the game fulfilling one of the star requirements.",
