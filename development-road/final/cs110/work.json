@@ -130,6 +130,12 @@
         "test": "I press left click with a weapon in hand and I shoot and the bullets fly out or the character attacks.",
         "link": "Unfortunately, I do not have access to the unity program and I worked on the Story my contributions are shown here https://docs.google.com/document/u/2/d/1G4r-zqL2Zx3RgOQX-PALf-1uC69H0FSDov0L8BMNWi0/mobilebasic",
         "done": true
+      },
+      "tests": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": true
       }
     },
     "dailyDraft": {
