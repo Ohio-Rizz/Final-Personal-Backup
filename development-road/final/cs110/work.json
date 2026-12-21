@@ -132,9 +132,9 @@
         "done": true
       },
       "tests": {
-        "result": "",
-        "test": "",
-        "link": "",
+        "result": "The regression suite checks the Windows game assembly and isolated C# logic. It can deliberately remove the saved Spare outcome to check whether the tests catch a broken ending.",
+        "test": "Recorded runs: run normally, then inject a lost Spare ending → expect the clean run to pass and the altered run to flag the missing branch → 45 of 45 passed normally. The altered run failed the “spared restores branch” check.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R10-Automated%20Regression%20Tests/README.md",
         "done": true
       },
       "levels": {
@@ -144,10 +144,10 @@
         "done": true
       },
       "dialogue": {
-        "result": "",
-        "test": "",
-        "link": "",
-        "done": false
+        "result": "The doctor and police desk use the same conversation panel. Each option carries an action or a reason it is unavailable. Closing the panel stops further selections.",
+        "test": "Everytime you hand in a bounty you are presented with a list of choices, with one being, the ability to hand in the current bounty.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R06-Reusable%20Dialogue%20or%20Interaction%20System/README.md",
+        "done": true
       },
       "save": {
         "result": "Continue loads the hunter’s saved progress, including the current story stage and ending. The game checks the save version before using the data.",
@@ -177,6 +177,12 @@
         "result": "The doctor and police officer decide which actions to offer. The shared dialogue panel displays those options and runs the selected action. The bounty manager handles proof and payment separately.",
         "test": "Automated component tests: give the shared panel two different questions → expect each to call its own response → the desk question and payment question each returned the matching reply. Separate warrant tests rejected a second claim.",
         "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R09-Modular%20Architecture/README.md",
+        "done": true
+      },
+      "inventory": {
+        "result": "Inventory slots combine matching items up to the stack limit. Extra items stay outside the full stack. Removing more than the slot contains only returns the available amount.",
+        "test": "Have an item with a stack of 8 and a limit of 10 and add 5 more. The stack with hit its limit and will transfer to the next available slot with the over flow of 3.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R05-Inventory%20or%20Structured%20Collection/README.md",
         "done": true
       }
     },
