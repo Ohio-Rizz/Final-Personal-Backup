@@ -138,10 +138,10 @@
         "done": true
       },
       "levels": {
-        "result": "",
-        "test": "",
-        "link": "",
-        "done": false
+        "result": "The hospital, slums, rich area,neutral area and hotel all serve as different levels. In addition, the 40 missions in the game contribute to different scenarios, alongside the bounties.",
+        "test": "`The different levels all have different behaviors, missions and looks. The missions have different characters, scenarios, and objectives to really distinguish themselves from each other, also they tell different stories as well.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R15-Three%20district%20levels%20or%20scenarios/README.md",
+        "done": true
       },
       "dialogue": {
         "result": "",
@@ -171,6 +171,12 @@
         "result": "Cody, Del and Cameron gave feedback on the game. In a separate placement fix, our team changed a van’s X, Y and Z coordinates because part of it went through a wall.",
         "test": "I seen the van with a play-tester, it was phased into the wall and we changed the XYZ coordinates of the van and the bug was fixed.",
         "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R13-External%20Playtest%20and%20Revision/README.md",
+        "done": true
+      },
+      "modular": {
+        "result": "The doctor and police officer decide which actions to offer. The shared dialogue panel displays those options and runs the selected action. The bounty manager handles proof and payment separately.",
+        "test": "Automated component tests: give the shared panel two different questions → expect each to call its own response → the desk question and payment question each returned the matching reply. Separate warrant tests rejected a second claim.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R09-Modular%20Architecture/README.md",
         "done": true
       }
     },
