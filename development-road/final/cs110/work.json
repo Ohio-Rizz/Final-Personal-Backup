@@ -127,8 +127,8 @@
     "evidence": {
       "core": {
         "result": "I worked on the story and playtested the build. The player can choose a hunter, take a bounty, fight the target and return proof for payment.",
-        "test": "I press left click with a weapon in hand and I shoot and the bullets fly out or the character attacks.",
-        "link": "Unfortunately, I do not have access to the unity program and I worked on the Story my contributions are shown here https://docs.google.com/document/u/2/d/1G4r-zqL2Zx3RgOQX-PALf-1uC69H0FSDov0L8BMNWi0/mobilebasic",
+        "test": "I press left click with a gun in hand, and bullets come out.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R01-Working%20Project%20Foundation/README.md",
         "done": true
       },
       "tests": {
@@ -150,7 +150,13 @@
         "done": false
       },
       "save": {
-        "result": "",
+        "result": "Continue loads the hunter’s saved progress, including the current story stage and ending. The game checks the save version before using the data.",
+        "test": "Saving saves the exact point the hunter is at and all behaviors associated, while loading restores said point.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R02-Save%20and%20Restore%20Progress/README.md",
+        "done": true
+      },
+      "branch": {
+        "result": "The player",
         "test": "",
         "link": "",
         "done": false
