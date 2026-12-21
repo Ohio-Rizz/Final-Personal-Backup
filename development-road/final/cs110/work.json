@@ -156,10 +156,22 @@
         "done": true
       },
       "branch": {
-        "result": "The player",
-        "test": "",
-        "link": "",
-        "done": false
+        "result": "The player has a choice at the end of the game which decides which ending they have and what character they control.",
+        "test": "Select sparing the daughter at the expense of the hunter gives ending 1, while killing the daughter and working secretly under the corp to bring her back is ending 2.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R03-Branching%20Story%20or%20Mission%20State/README.md",
+        "done": true
+      },
+      "settings": {
+        "result": "Audio and display settings are stored separately from story progress, so a damaged game save does not erase the player’s preferences.",
+        "test": "input 40 volume and lower sensitivity and these items are saved across saves.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R04-Settings%20that%20Persist/README.md",
+        "done": true
+      },
+      "external": {
+        "result": "Cody, Del and Cameron gave feedback on the game. In a separate placement fix, our team changed a van’s X, Y and Z coordinates because part of it went through a wall.",
+        "test": "I seen the van with a play-tester, it was phased into the wall and we changed the XYZ coordinates of the van and the bug was fixed.",
+        "link": "https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/main/Star%20Requirements/R13-External%20Playtest%20and%20Revision/README.md",
+        "done": true
       }
     },
     "dailyDraft": {
